@@ -1,10 +1,10 @@
 field,value,note
-generated_at,2026-12-11,date of the most recent snapshot
+generated_at,2026-12-12,date of the most recent snapshot
 first_snapshot,2026-06-02,
-snapshots,142,days actually measured
-calendar_days,193,days spanned end to end
+snapshots,143,days actually measured
+calendar_days,194,days spanned end to end
 missing_days,51,rows present in history.csv with status='no snapshot'
-coverage_pct,73.6,
+coverage_pct,73.7,
 reconstructed_days,2026-12-05,"missed mornings rebuilt afterwards from a rewound read; counted as measured, status='reconstructed' in history.csv"
 unbroken_since,2026-10-31,SAFE TO CHART from here — no gaps between this date and the latest
 metrics_current,161,metrics in the most recent snapshot
